@@ -6,6 +6,10 @@ T. Oladipo, A. Chakma, S. Ramasamy Ramamurthy, and H. Kyeremateng-Boateng, "Enga
 
 EngageTrace flags a student whose weekly LMS activity has dropped and stayed low, while holding back flags in weeks when the whole course is quiet. The detector (CAP) compares each student with their own earlier weeks and with the course median in the same week.
 
+## Download
+
+The complete code and results are in the v1.0 release: open **Releases** on this page and download `updated-engagetrace.zip`, or go to https://github.com/Toladipo0115/updated-engagetrace/releases/tag/v1.0. The folders listed below are inside that zip.
+
 ## Contents
 
 | Folder | Purpose |
